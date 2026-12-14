@@ -7,8 +7,7 @@ The areas it covers:
 `ros2_control` hardware interfaces over CAN, EKF fusion of odometry, IMU and RTK GNSS,
 LiDAR processing and costmap layers, and Nav2 planners, controllers and behavior tree nodes.
 
---
-
+---
 
 **Open source**
 
