@@ -15,6 +15,6 @@ LiDAR processing and costmap layers, and Nav2 planners, controllers and behavior
 - [septentrio_gnss_driver#194](https://github.com/septentrio-gnss/septentrio_gnss_driver/pull/194)
   — named PVT solution-type constants and a bitmask across the driver's messages, so
   downstream code can test GNSS fix quality straight from the message definition.
-- [sick_scan_xd#532](https://github.com/SICKAG/sick_scan_xd/issues/532) — reported a
+- [sick_scan_xd#532](https://github.com/SICKAG/sick_scan_xd/issues/532) —
   malformed `LaserScan` header on the multiScan165 that made the scans unusable for SLAM;
   SICK traced it to a 2π wrap-around in the `angle_increment` calculation and fixed it.
